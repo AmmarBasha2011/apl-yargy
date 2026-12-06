@@ -1,0 +1,20 @@
+{
+  "name": "yargy",
+  "package": "yargy",
+  "version": "1.0.0",
+  "title": "مكتبة yargy — مكتبة yargy للغة APL للغة APL",
+  "description": "مكتبة yargy للغة APL. كلمات عربية للغة APL تلف حزمة yargy.",
+  "entry": "yargy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yargy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yargy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yargy"
+}
