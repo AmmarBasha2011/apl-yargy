@@ -3,7 +3,7 @@
  "package": "yargy",
  "version": "1.0.0",
  "title": "مكتبة yargy للغة APL",
- "description": "مكتبة yargy للغة APL. كلمات عربية للغة APL تلف حزمة yargy.",
+ "description": "استخراج حقائق من النصوص الروسية بقواعد بأسماء عربية: القواعد والوسوم.",
  "entry": "yargy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
